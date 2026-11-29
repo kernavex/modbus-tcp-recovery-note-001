@@ -1,0 +1,29 @@
+name: Publish verified research note
+on:
+  push:
+    branches: [publication-transfer]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Verify archive and publish files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = 97dc9cdc38fd0689c0a91b7f9e75b04d8da5e0e6
+          asset=$(gh api repos/$GITHUB_REPOSITORY/releases --jq '.[] | select(.draft and .tag_name == "note-001") | .assets[] | select(.name == "KERNAVEX-Note-001.zip") | .id')
+          test -n "$asset"
+          gh api -H 'Accept: application/octet-stream' repos/$GITHUB_REPOSITORY/releases/assets/$asset > /tmp/note.zip
+          echo 'fa98f77327cff6c405399608fc83232df9d223ac85fd98e7ca7183633e4c35f4  /tmp/note.zip' | sha256sum -c -
+          unzip -oq /tmp/note.zip
+          sha256sum --quiet -c SHA256SUMS
+          git add -f .
+          test "$(git write-tree)" = 04f14dcdbb95d81afd4ba29e4dea18f23216dc08
+          git -c user.name=KERNAVEX -c user.email=362169911+kernavex@users.noreply.github.com commit -m 'Publish KERNAVEX Research Note 001: TCP Recovery Is Not Data Recovery'
+          git push origin HEAD:main
