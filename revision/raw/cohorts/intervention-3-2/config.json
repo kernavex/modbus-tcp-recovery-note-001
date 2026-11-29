@@ -1,0 +1,1 @@
+{"stage": "intervention", "wave": 3, "seed": 3104, "bits": "000", "n": 16, "horizon": 3, "timeout": 0.095, "poll": 0.15, "workers": 1, "ms": 12, "queue": 24, "ac_ms": 1, "fixed": 0.05, "cancel_old": false, "labport": 23502}

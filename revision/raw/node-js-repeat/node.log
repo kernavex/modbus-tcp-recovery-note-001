@@ -1,0 +1,15 @@
+KVJSON {"kind":"tcp","t":3813.859540713}
+KVJSON {"kind":"good","t":3813.860617975,"epoch":1,"seq":6,"stamp":3813.841436963,"value":0}
+KVJSON {"kind":"tcp","t":3814.912841066}
+KVJSON {"kind":"reject","t":3814.913315012,"epoch":1,"seq":8}
+KVJSON {"kind":"reject","t":3815.063065301,"epoch":1,"seq":8}
+KVJSON {"kind":"reject","t":3815.212805349,"epoch":1,"seq":8}
+KVJSON {"kind":"reject","t":3815.363533239,"epoch":1,"seq":8}
+KVJSON {"kind":"reject","t":3815.51882225,"epoch":1,"seq":8}
+KVJSON {"kind":"reject","t":3815.665669278,"epoch":1,"seq":8}
+KVJSON {"kind":"good","t":3815.816585703,"epoch":1,"seq":44,"stamp":3815.778570741,"value":6}
+KVJSON {"kind":"good","t":3815.967327498,"epoch":1,"seq":47,"stamp":3815.931057479,"value":6}
+KVJSON {"kind":"good","t":3816.117983244,"epoch":1,"seq":50,"stamp":3816.08175308,"value":7}
+KVJSON {"kind":"good","t":3816.267691751,"epoch":1,"seq":53,"stamp":3816.232498527,"value":7}
+KVJSON {"kind":"good","t":3816.418250697,"epoch":1,"seq":56,"stamp":3816.38316899,"value":8}
+KVJSON {"kind":"good","t":3816.568872282,"epoch":1,"seq":59,"stamp":3816.536089422,"value":8}

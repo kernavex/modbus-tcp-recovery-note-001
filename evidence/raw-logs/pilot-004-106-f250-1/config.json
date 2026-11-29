@@ -1,0 +1,26 @@
+{
+  "out": "/workspace/scratch/fff964e5187e/kernavex-recovery-research/evidence/raw-logs/pilot-004-106-f250-1",
+  "policy": "f250",
+  "n": 1,
+  "seed": 106,
+  "scenario": "clean",
+  "duration": null,
+  "lag": 1.2,
+  "slots": 1536,
+  "service": 0.0,
+  "horizon": 10,
+  "spread": false,
+  "light": false,
+  "phase": 0.12515597862468641,
+  "outage": 0.9639635777990232,
+  "flap": [
+    [
+      0.07217927792818478,
+      0.24073011699543087
+    ],
+    [
+      0.17673045211950927,
+      0.09906959289705376
+    ]
+  ]
+}

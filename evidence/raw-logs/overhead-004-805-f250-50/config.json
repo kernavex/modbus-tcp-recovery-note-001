@@ -1,0 +1,27 @@
+{
+  "out": "/workspace/scratch/fff964e5187e/kernavex-recovery-research/evidence/raw-logs/overhead-004-805-f250-50",
+  "policy": "f250",
+  "n": 50,
+  "seed": 805,
+  "scenario": "clean",
+  "duration": null,
+  "lag": 1.2,
+  "slots": 1536,
+  "service": 0.0,
+  "packet": null,
+  "horizon": 10,
+  "spread": false,
+  "light": false,
+  "phase": 0.09158382295769897,
+  "outage": 0.9192070720722576,
+  "flap": [
+    [
+      0.07950995707370362,
+      0.13497136957095238
+    ],
+    [
+      0.18724399120072255,
+      0.16441832985948013
+    ]
+  ]
+}

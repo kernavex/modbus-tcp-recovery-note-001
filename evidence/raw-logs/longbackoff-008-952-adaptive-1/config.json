@@ -1,0 +1,27 @@
+{
+  "out": "/workspace/scratch/fff964e5187e/kernavex-recovery-research/evidence/raw-logs/longbackoff-008-952-adaptive-1",
+  "policy": "adaptive",
+  "n": 1,
+  "seed": 952,
+  "scenario": "clean",
+  "duration": 7.763283902044839,
+  "lag": 1.2,
+  "slots": 1536,
+  "service": 0.0,
+  "packet": null,
+  "horizon": 10,
+  "spread": false,
+  "light": false,
+  "phase": 0.03274304557258702,
+  "outage": 7.763283902044839,
+  "flap": [
+    [
+      0.07640108525244925,
+      0.12026880387699827
+    ],
+    [
+      0.09152958292764646,
+      0.20865250591574525
+    ]
+  ]
+}

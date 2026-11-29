@@ -1,0 +1,16 @@
+{
+  "ttfc": 0,
+  "ttfmr": 0,
+  "ttfr": 0,
+  "ttsr": 0,
+  "first": 0,
+  "peak": 0,
+  "people": 11916,
+  "groups": 2206,
+  "failed": [
+    "confirm-041-30-11586-f2-1"
+  ],
+  "pairs": 999,
+  "paired_mean": 1.0108283625075158,
+  "wave_replacement": 1.0107306128170057
+}

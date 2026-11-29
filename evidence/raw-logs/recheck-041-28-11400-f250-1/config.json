@@ -1,0 +1,28 @@
+{
+  "out": "evidence/raw-logs/recheck-041-28-11400-f250-1",
+  "lab_port": 22528,
+  "policy": "f250",
+  "n": 1,
+  "seed": 11400,
+  "scenario": "clean",
+  "duration": 0.7568939750024626,
+  "lag": 1.2,
+  "slots": 1536,
+  "service": 0.0,
+  "packet": null,
+  "horizon": 10,
+  "spread": false,
+  "light": false,
+  "phase": 0.08134986137572993,
+  "outage": 0.7568939750024626,
+  "flap": [
+    [
+      0.18680140140853305,
+      0.14087461201637919
+    ],
+    [
+      0.09248020444896565,
+      0.13313843168391679
+    ]
+  ]
+}

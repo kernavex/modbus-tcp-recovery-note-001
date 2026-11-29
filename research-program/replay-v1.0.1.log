@@ -1,0 +1,18 @@
+{'ttfc': 0, 'ttfmr': 0, 'ttfr': 0, 'ttsr': 0, 'first': 0, 'peak': 0, 'people': 11916, 'groups': 2206, 'failed': ['confirm-041-30-11586-f2-1'], 'pairs': 999, 'paired_mean': np.float64(1.0108283625075158), 'wave_replacement': np.float64(1.0107306128170057)}
+688 154715 Counter({'no_unique_causal_path': 418}) {'missing_request': {'old': {}, 'new': {'no_unique_causal_path': 1}}, 'duplicate_publication': {'old': {}, 'new': {'missing_validation': 1, 'event_consumed_twice': 1}}, 'future_reply': {'old': {}, 'new': {'no_unique_causal_path': 1}}, 'reply_order': {'old': {}, 'new': {'order_device': 1, 'no_unique_causal_path': 217}}}
+test_age (test_program.Verification.test_age) ... ok
+test_client_incarnation_swap (test_program.Verification.test_client_incarnation_swap) ... ok
+test_control (test_program.Verification.test_control) ... ok
+test_expiry_and_reset (test_program.Verification.test_expiry_and_reset) ... ok
+test_mutations (test_program.Verification.test_mutations) ... ok
+test_same_tid_after_reconnect (test_program.Verification.test_same_tid_after_reconnect) ... ok
+test_server_incarnation_swap (test_program.Verification.test_server_incarnation_swap) ... ok
+test_valid_accept_after_tcp_and_close_before_rx (test_program.Verification.test_valid_accept_after_tcp_and_close_before_rx) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
+historical 624 {'brier_prob': 0.0172, 'brier_det': 0.1186, 'log_prob': 0.0715, 'log_det': 1.6384} paired Brier CI by repetition [np.float64(-0.10811460489423234), np.float64(-0.0945757012691218)] overlap 9
+new 224 {'brier_prob': 0.0649, 'brier_det': 0.183, 'log_prob': 0.2105, 'log_det': 2.5287} paired Brier CI by repetition [np.float64(-0.160514469389727), np.float64(-0.07414062509330446)] overlap 1
+REPLAY_EXIT=0

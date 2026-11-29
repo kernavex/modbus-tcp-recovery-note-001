@@ -1,0 +1,26 @@
+{
+  "out": "/workspace/scratch/fff964e5187e/kernavex-recovery-research/evidence/raw-logs/repeat-009-402-f2-1",
+  "policy": "f2",
+  "n": 1,
+  "seed": 402,
+  "scenario": "clean",
+  "duration": null,
+  "lag": 1.2,
+  "slots": 1536,
+  "service": 0.0,
+  "horizon": 10,
+  "spread": false,
+  "light": false,
+  "phase": 0.14239556458515767,
+  "outage": 0.26466480511161444,
+  "flap": [
+    [
+      0.1535007489791723,
+      0.15490121400670553
+    ],
+    [
+      0.14143925196846446,
+      0.15545248575690873
+    ]
+  ]
+}

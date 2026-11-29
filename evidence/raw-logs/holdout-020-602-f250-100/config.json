@@ -1,0 +1,27 @@
+{
+  "out": "/workspace/scratch/fff964e5187e/kernavex-recovery-research/evidence/raw-logs/holdout-020-602-f250-100",
+  "policy": "f250",
+  "n": 100,
+  "seed": 602,
+  "scenario": "flap",
+  "duration": null,
+  "lag": 1.2,
+  "slots": 4,
+  "service": 0.004,
+  "packet": null,
+  "horizon": 10,
+  "spread": true,
+  "light": false,
+  "phase": 0.07719817745449585,
+  "outage": 0.47124590531673977,
+  "flap": [
+    [
+      0.16560561388077585,
+      0.1639695498010683
+    ],
+    [
+      0.1482765715740224,
+      0.15072986125244944
+    ]
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "runtime": false,
+  "down": 3813.944235382,
+  "up": 3814.665843959,
+  "ready": 3815.778518758,
+  "first_good": 3815.816585703,
+  "dashboard_replay": [
+    {
+      "status": "RECOVERED",
+      "t": 3814.912841066
+    }
+  ],
+  "rejected": 6,
+  "bad_publications": 0
+}

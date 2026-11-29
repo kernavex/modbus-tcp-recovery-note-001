@@ -1,0 +1,26 @@
+{
+  "out": "/workspace/scratch/fff964e5187e/kernavex-recovery-research/evidence/raw-logs/holdout-010-603-jitter-100",
+  "policy": "jitter",
+  "n": 100,
+  "seed": 603,
+  "scenario": "flap",
+  "duration": null,
+  "lag": 1.2,
+  "slots": 4,
+  "service": 0.004,
+  "horizon": 10,
+  "spread": false,
+  "light": false,
+  "phase": 0.040543316307607574,
+  "outage": 0.6750914176010425,
+  "flap": [
+    [
+      0.12790201254983669,
+      0.1824775179123924
+    ],
+    [
+      0.13769690907875087,
+      0.09760544268950332
+    ]
+  ]
+}

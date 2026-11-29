@@ -1,0 +1,27 @@
+{
+  "out": "evidence/raw-logs/censor-001-961-f250-1",
+  "policy": "f250",
+  "n": 1,
+  "seed": 961,
+  "scenario": "delayed",
+  "duration": null,
+  "lag": 2.0,
+  "slots": 1536,
+  "service": 0.0,
+  "packet": null,
+  "horizon": 1.0,
+  "spread": false,
+  "light": false,
+  "phase": 0.1143310718583695,
+  "outage": 0.6402826400380686,
+  "flap": [
+    [
+      0.08427265163188347,
+      0.23371434157371693
+    ],
+    [
+      0.1031027105565668,
+      0.11028623331322174
+    ]
+  ]
+}

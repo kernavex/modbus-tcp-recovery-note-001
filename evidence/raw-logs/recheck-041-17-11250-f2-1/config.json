@@ -1,0 +1,28 @@
+{
+  "out": "evidence/raw-logs/recheck-041-17-11250-f2-1",
+  "lab_port": 22517,
+  "policy": "f2",
+  "n": 1,
+  "seed": 11250,
+  "scenario": "clean",
+  "duration": 1.233467392292642,
+  "lag": 1.2,
+  "slots": 1536,
+  "service": 0.0,
+  "packet": null,
+  "horizon": 10,
+  "spread": false,
+  "light": false,
+  "phase": 0.024749829633350345,
+  "outage": 1.233467392292642,
+  "flap": [
+    [
+      0.09774811061069463,
+      0.2378213629500585
+    ],
+    [
+      0.07511795680827855,
+      0.18752815859216718
+    ]
+  ]
+}

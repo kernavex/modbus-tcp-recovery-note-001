@@ -1,0 +1,27 @@
+{
+  "out": "/workspace/scratch/fff964e5187e/kernavex-recovery-research/evidence/raw-logs/longbackoff-005-953-step-1",
+  "policy": "step",
+  "n": 1,
+  "seed": 953,
+  "scenario": "clean",
+  "duration": 7.509344139200468,
+  "lag": 1.2,
+  "slots": 1536,
+  "service": 0.0,
+  "packet": null,
+  "horizon": 10,
+  "spread": false,
+  "light": false,
+  "phase": 0.015629713728727193,
+  "outage": 7.509344139200468,
+  "flap": [
+    [
+      0.12020115338850876,
+      0.13018779360886099
+    ],
+    [
+      0.12637947508524866,
+      0.10090519791942178
+    ]
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "out": "/workspace/scratch/fff964e5187e/kernavex-recovery-research/evidence/raw-logs/screen-020-203-jitter-1",
+  "policy": "jitter",
+  "n": 1,
+  "seed": 203,
+  "scenario": "clean",
+  "duration": null,
+  "lag": 1.2,
+  "slots": 1536,
+  "service": 0.0,
+  "packet": null,
+  "horizon": 10,
+  "spread": false,
+  "light": false,
+  "phase": 0.029067518275707926,
+  "outage": 0.9126339405635737,
+  "flap": [
+    [
+      0.14805879168229752,
+      0.12402086857418927
+    ],
+    [
+      0.17135954468742307,
+      0.18513724681912785
+    ]
+  ]
+}

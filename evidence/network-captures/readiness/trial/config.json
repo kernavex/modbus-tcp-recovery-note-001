@@ -1,0 +1,26 @@
+{
+  "out": "/workspace/scratch/fff964e5187e/kernavex-recovery-research/evidence/network-captures/readiness/trial",
+  "policy": "f250",
+  "n": 1,
+  "seed": 987,
+  "scenario": "delayed",
+  "duration": 0.7,
+  "lag": 1.5,
+  "slots": 1536,
+  "service": 0.0,
+  "horizon": 10,
+  "spread": false,
+  "light": false,
+  "phase": 0.097576987093912,
+  "outage": 0.7,
+  "flap": [
+    [
+      0.13874605163877837,
+      0.19024973217188934
+    ],
+    [
+      0.19751608533430787,
+      0.09495765449631077
+    ]
+  ]
+}

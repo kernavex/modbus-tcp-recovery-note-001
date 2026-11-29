@@ -1,0 +1,27 @@
+{
+  "out": "/workspace/scratch/fff964e5187e/kernavex-recovery-research/evidence/raw-logs/confirm-043-12-11132-f250-1",
+  "policy": "f250",
+  "n": 1,
+  "seed": 11132,
+  "scenario": "clean",
+  "duration": 1.1192169354639272,
+  "lag": 1.2,
+  "slots": 1536,
+  "service": 0.0,
+  "packet": null,
+  "horizon": 10,
+  "spread": false,
+  "light": false,
+  "phase": 0.07960447761484835,
+  "outage": 1.1192169354639272,
+  "flap": [
+    [
+      0.1318472473100222,
+      0.22890616593191093
+    ],
+    [
+      0.07181125323684863,
+      0.13486649247775526
+    ]
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "early_mean": {
+    "fixed": 0.8009053470000254,
+    "backoff": 5.810318078999974
+  },
+  "observer": {
+    "first_tcp_s": 0.06874667500005671,
+    "first_observed_request_s": 0.06876538699998491,
+    "first_observed_reply_s": 1.7738856200003283,
+    "first_good_s": 1.773971002000053,
+    "peer": 40868,
+    "tid": 5,
+    "observed_gap_s": 1.7051202330003434,
+    "tcp_to_good_s": 1.7052243269999963,
+    "bytes_at_socket_boundary": true,
+    "raw_ip_capture": false
+  },
+  "good": 3815.816585703,
+  "up": 3814.665843959,
+  "tcp": 3814.912841066,
+  "false_green": 0.9037446369998179,
+  "without_data": 1.150741743999788,
+  "rejected": 6
+}
